@@ -1,0 +1,38 @@
+<section class="section-wrap site-section demo-section" id="demo">
+  <div class="section-heading demo-heading">
+    <span class="section-kicker">// AI ARMY — TEMPORARY PLAYGROUND</span>
+    <h2>Try the AI interface.</h2>
+    <p>The AI Army initiative is currently under planning. The demo runs on Gemini API. BYOK (Bring Your Own Key) is available for Gemini, Claude, and DeepSeek.</p>
+  </div>
+  <div class="demo-panel">
+    <div class="demo-form">
+      <div class="demo-panel-top"><div><span class="panel-label">ELCICA // AI ARMY</span><span class="panel-title">Temporary demo</span></div><span class="demo-status"><i></i> READY</span></div>
+      <label for="provider">AI provider</label>
+      <select id="provider" name="provider">
+        <option value="gemini">Gemini</option>
+        <option value="claude">Claude</option>
+        <option value="deepseek">DeepSeek</option>
+      </select>
+      <fieldset class="connection-choice">
+        <legend>Connection method</legend>
+        <label class="choice"><input type="radio" name="connection" value="elcica" checked><span><b>Gemini demo endpoint</b><small>Runs on Gemini API</small></span></label>
+        <label class="choice"><input type="radio" name="connection" value="byok"><span><b>Use my own API key</b><small>Sent directly to the provider</small></span></label>
+      </fieldset>
+      <div class="key-field" id="key-field" hidden>
+        <label for="api-key">Provider API key <span id="key-provider-label"></span></label>
+        <input id="api-key" type="password" autocomplete="off" spellcheck="false" placeholder="Paste your API key">
+        <p class="privacy-note">Key is used in this browser session only. It is not stored or sent to Elcica.</p>
+      </div>
+      <label for="prompt">Your prompt</label>
+      <textarea id="prompt" rows="3" maxlength="1200" placeholder="Ask the AI a question..." required></textarea>
+      <div class="prompt-footer"><span id="char-count">0 / 1200</span><button class="button button-primary submit-button" id="submit-demo" type="button">SEND PROMPT <span aria-hidden="true">↗</span></button></div>
+      <p class="demo-error" id="demo-error" role="alert" hidden></p>
+    </div>
+    <div class="demo-output">
+      <div class="output-head"><span class="output-indicator"></span><span>AI RESPONSE</span><span class="output-model" id="output-model">AWAITING PROMPT</span></div>
+      <div class="output-content" id="output-content" aria-live="polite"><div class="empty-state"><span class="empty-sparkle">✳</span><p>Response will appear here.</p><small>Enter a prompt and choose a connection method.</small></div></div>
+      <div class="output-foot"><span>Do not submit sensitive information.</span><span>ELCICA <b>//</b> PLAYGROUND</span></div>
+    </div>
+  </div>
+  <p class="demo-disclaimer">When using your own API key, requests are sent directly from your browser to the selected provider. Direct use may depend on provider CORS settings.</p>
+</section>
