@@ -16,9 +16,11 @@
 
   const refreshConnection = () => {
     const usesOwnKey = connectionMode() === "byok";
+    if (!usesOwnKey) providerSelect.value = "gemini";
+    providerSelect.disabled = !usesOwnKey;
     keyField.hidden = !usesOwnKey;
     keyInput.required = usesOwnKey;
-    keyProviderLabel.textContent = `untuk ${providerNames[providerSelect.value]}`;
+    keyProviderLabel.textContent = `for ${providerNames[providerSelect.value]}`;
   };
 
   document.querySelectorAll('input[name="connection"]').forEach((input) => {
@@ -118,7 +120,7 @@
     if (requestController) requestController.abort();
     requestController = new AbortController();
     submitButton.disabled = true;
-    submitButton.textContent = "Memproses...";
+    submitButton.textContent = "PROCESSING...";
     modelOutput.textContent = providerNames[provider].toUpperCase();
     answerOutput.replaceChildren();
     const loading = document.createElement("div");
@@ -153,7 +155,7 @@
         const detail = typeof data === "object" && data
           ? data.error?.message || data.error || data.message
           : data;
-        throw new Error(typeof detail === "string" ? detail : `Permintaan gagal (HTTP ${response.status}).`);
+        throw new Error(typeof detail === "string" ? detail : `Request failed (HTTP ${response.status}).`);
       }
       const answer = getResponseText(data);
       if (!answer) throw new Error("The response was received, but its format was not recognized.");
@@ -161,7 +163,7 @@
       answerText.className = "answer-text";
       answerText.textContent = answer;
       answerOutput.replaceChildren(answerText);
-      modelOutput.textContent = `${providerNames[provider].toUpperCase()} · SELESAI`;
+      modelOutput.textContent = `${providerNames[provider].toUpperCase()} · DONE`;
     } catch (error) {
       if (error.name === "AbortError") return;
       answerOutput.replaceChildren();
@@ -176,7 +178,7 @@
       empty.append(message, hint);
       answerOutput.append(empty);
       showError(error.message || "An error occurred while contacting the service.");
-      modelOutput.textContent = "PERMINTAAN GAGAL";
+      modelOutput.textContent = "REQUEST FAILED";
     } finally {
       if (mode === "byok") keyInput.value = "";
       submitButton.disabled = false;
