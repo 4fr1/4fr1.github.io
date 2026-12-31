@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="theme-color" content="#080d0b">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:type" content="website">
+  <title>{{ page.title | escape }}</title>
+  <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon-32x32.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/landing.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ELCICA Syndicate, beranda">
+      <span>ELCICA<small>SYNDICATE // 001</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      <a href="#status">STATUS</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#team">SYNDICATE</a>
+      <a href="#demo">AI DEMO</a>
+    </nav>
+    <a class="header-cta" href="mailto:admin@elcica.xyz">CONTACT <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow">// INDEPENDENT TECHNOLOGY INITIATIVE</div>
+        <h1>ELCICA<span class="cursor" aria-hidden="true"></span></h1>
+        <h2>Extreme Legend Community of Indonesian Cyber Army</h2>
+        <p class="hero-lead">Independent minds. Autonomous technology. Building digital systems, exploring engineering, and developing ideas beyond conventional boundaries.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">EXPLORE PROJECTS</a>
+          <a class="button button-quiet" href="#team">MEET THE SYNDICATE</a>
+        </div>
+      </div>
+      <div class="terminal" aria-label="ELCICA command terminal">
+        <div class="terminal-head"><span>ELCICA // COMMAND TERMINAL</span><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="terminal-body">
+          <p><strong>root@elcica</strong>:~$ initialize_core</p>
+          <p>[<strong>OK</strong>] Rust runtime initialized</p>
+          <p>[<strong>OK</strong>] WebAssembly environment ready</p>
+          <p>[<strong>OK</strong>] Public interface available</p>
+          <p>[<span class="amber">INFO</span>] Human operators: 01</p>
+          <p>[<strong>READY</strong>] Awaiting next mission</p>
+          <span class="terminal-status">● CORE INTERFACE ONLINE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap site-section" id="status">
+      <div class="section-heading">
+        <span class="section-kicker">// 01 — SYSTEM OVERVIEW</span>
+        <h2>Operational Profile</h2>
+        <p>A small independent operation with a long-term vision.</p>
+      </div>
+      <div class="stats">
+        <article class="stat"><strong>01</strong><span>Human Operator</span></article>
+        <article class="stat"><strong>Rust</strong><span>Core Engineering</span></article>
+        <article class="stat"><strong>WASM</strong><span>Runtime Technology</span></article>
+        <article class="stat"><strong>∞</strong><span>Ideas in Queue</span></article>
+      </div>
+    </section>
+
+    <section class="section-wrap site-section" id="projects">
+      <div class="section-heading">
+        <span class="section-kicker">// 02 — DEVELOPMENT ARSENAL</span>
+        <h2>Projects &amp; Initiatives</h2>
+        <p>Current engineering work and future development targets.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project"><div class="project-top"><span>PROJECT_001</span><span class="status">CORE ONLINE</span></div><h3>ELCICA Core Platform</h3><p>Rust-powered web infrastructure and the foundation for future digital services.</p><div class="tech"><span>RUST</span><span>WASM</span><span>ASKAMA</span></div></article>
+        <article class="project"><div class="project-top"><span>PROJECT_002</span><span class="status planned">IN DEVELOPMENT</span></div><h3>Temporary Mail System</h3><p>A lightweight temporary email service concept with a focus on privacy and simplicity.</p><div class="tech"><span>RUST</span><span>API</span><span>KV</span></div></article>
+        <article class="project"><div class="project-top"><span>PROJECT_003</span><span class="status planned">PLANNED</span></div><h3>Offline-First PWA POS</h3><p>Business application concept designed for offline operation and reliable data handling.</p><div class="tech"><span>PWA</span><span>INDEXEDDB</span><span>HMAC</span></div></article>
+        <article class="project"><div class="project-top"><span>PROJECT_004</span><span class="status planned">PLANNED</span></div><h3>Security Toolkit &amp; E2EE Vault</h3><p>Research initiative exploring security tools, encrypted storage, and privacy engineering.</p><div class="tech"><span>SECURITY</span><span>CRYPTOGRAPHY</span><span>PRIVACY</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap site-section" id="team">
+      <div class="section-heading">
+        <span class="section-kicker">// 03 — PERSONNEL DIRECTORY</span>
+        <h2>The Syndicate</h2>
+        <p>Small team. Multiple responsibilities. One shared vision.</p>
+      </div>
+      <div class="team-grid">
+        <article class="team-card"><span class="team-icon">◈</span><strong>COMMANDER</strong><h3>Founder &amp; Strategist</h3><p>Defining the mission, planning the roadmap, and approving ideas from the same person.</p></article>
+        <article class="team-card"><span class="team-icon">⌘</span><strong>ENGINEERING</strong><h3>Rust Architect</h3><p>Building applications, services, and occasionally negotiating with the compiler.</p></article>
+        <article class="team-card"><span class="team-icon">⬡</span><strong>SECURITY</strong><h3>Security Research</h3><p>Exploring secure architecture, privacy, and responsible security practices.</p></article>
+        <article class="team-card"><span class="team-icon">▣</span><strong>INFRASTRUCTURE</strong><h3>DevOps Engineer</h3><p>Deployment, automation, infrastructure, and mobile terminal operations.</p></article>
+        <article class="team-card"><span class="team-icon">⌕</span><strong>QUALITY CONTROL</strong><h3>QA Specialist</h3><p>Testing every release and discovering bugs at the least convenient hours.</p></article>
+        <article class="team-card"><span class="team-icon">◉</span><strong>RESEARCH</strong><h3>Innovation Division</h3><p>Exploring emerging technologies and turning ambitious ideas into projects.</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap initiative-section">
+      <div class="initiative-card">
+        <div><span class="section-kicker">// FUTURE INITIATIVE</span><h2>AI Army — Recruitment Phase</h2><p>An upcoming multi-agent AI initiative focused on research, development, automation, and intelligent digital assistance. Currently under planning.</p></div>
+        <span class="status planned">COMING LATER</span>
+      </div>
+    </section>
+
+    <section class="section-wrap site-section demo-section" id="demo">
+      <div class="section-heading demo-heading"><span class="section-kicker">// AI ARMY — TEMPORARY PLAYGROUND</span><h2>Try the AI interface.</h2><p>The AI Army initiative is currently under planning. This temporary demo supports Gemini, Claude, and DeepSeek; choose the Elcica endpoint or use your own provider key directly in the browser.</p></div>
+      <div class="demo-panel">
+        <div class="demo-form">
+          <div class="demo-panel-top"><div><span class="panel-label">ELCICA // AI ARMY</span><span class="panel-title">Temporary demo</span></div><span class="demo-status"><i></i> READY</span></div>
+          <label for="provider">AI provider</label>
+          <select id="provider" name="provider">
+            <option value="gemini">Gemini</option>
+            <option value="claude">Claude</option>
+            <option value="deepseek">DeepSeek</option>
+          </select>
+          <fieldset class="connection-choice">
+            <legend>Connection method</legend>
+            <label class="choice"><input type="radio" name="connection" value="elcica" checked><span><b>Elcica demo endpoint</b><small>Try without a provider key</small></span></label>
+            <label class="choice"><input type="radio" name="connection" value="byok"><span><b>Use my own API key</b><small>Sent directly to the provider</small></span></label>
+          </fieldset>
+          <div class="key-field" id="key-field" hidden>
+            <label for="api-key">Provider API key <span id="key-provider-label"></span></label>
+            <input id="api-key" type="password" autocomplete="off" spellcheck="false" placeholder="Paste your API key">
+            <p class="privacy-note">Key is used in this browser session only. It is not stored or sent to Elcica.</p>
+          </div>
+          <label for="prompt">Your prompt</label>
+          <textarea id="prompt" rows="3" maxlength="1200" placeholder="Ask the AI a question..." required></textarea>
+          <div class="prompt-footer"><span id="char-count">0 / 1200</span><button class="button button-primary submit-button" id="submit-demo" type="button">SEND PROMPT <span aria-hidden="true">↗</span></button></div>
+          <p class="demo-error" id="demo-error" role="alert" hidden></p>
+        </div>
+        <div class="demo-output">
+          <div class="output-head"><span class="output-indicator"></span><span>AI RESPONSE</span><span class="output-model" id="output-model">AWAITING PROMPT</span></div>
+          <div class="output-content" id="output-content" aria-live="polite"><div class="empty-state"><span class="empty-sparkle">✳</span><p>Response will appear here.</p><small>Enter a prompt and choose a connection method.</small></div></div>
+          <div class="output-foot"><span>Do not submit sensitive information.</span><span>ELCICA <b>//</b> PLAYGROUND</span></div>
+        </div>
+      </div>
+      <p class="demo-disclaimer">When using your own API key, requests are sent directly from your browser to the selected provider. Direct use may depend on provider CORS settings.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="section-wrap footer-inner"><span>© {{ site.time | date: "%Y" }} <strong>ELCICA SYNDICATE</strong>. Built with Rust, WebAssembly, and determination.</span><span class="footer-note">ONE HUMAN. SIX DIVISIONS. COFFEE POWERED. HUMAN OPERATED.</span><a href="mailto:admin@elcica.xyz">admin@elcica.xyz ↗</a></div></footer>
+  <script src="{{ '/assets/js/landing-demo.js' | relative_url }}" defer></script>
+</body>
+</html>
