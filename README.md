@@ -22,5 +22,15 @@ Serif is a modern business theme for Jekyll. It contains multiple content types 
 - Under 20KB without Google fonts ⚡⚡⚡
 - Robust example content included
 - Royalty free illustrations included
+
+## Tes endpoint AI dari Termux
+
+Jalankan satu perintah ini untuk mengirim prompt tanpa API key dan melihat status HTTP beserta responsnya:
+
+```sh
+curl -sS -i -w '\nHTTP %{http_code}\n' -X POST 'https://elcica.xyz/api/ai' -H 'Content-Type: application/json' --data '{"provider":"gemini","prompt":"Balas singkat: API aktif?"}'
+```
+
+Request sengaja tidak menyertakan `api_key`. Jika API key server-side kosong atau belum dikonfigurasi, respons HTTP non-2xx dan body error akan terlihat di output; jika sukses, endpoint dapat memakai kredensial server-side. Jangan tempel API key ke command agar tidak tersimpan di shell history.
  
  
