@@ -57,7 +57,7 @@
   const requestOptions = (provider, prompt, apiKey, signal) => {
     if (provider === "gemini") {
       return {
-        url: "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+        url: "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
         options: {
           method: "POST",
           headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
