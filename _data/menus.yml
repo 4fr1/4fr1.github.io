@@ -1,9 +1,12 @@
 main:
-  - name: "Services"
+  - name: "Home"
+    url: "/"
+    weight: 1
+  - name: "Solutions"
     url: "/services/"
     weight: 2
-  - name: "Team"
-    url: "/team/"
+  - name: "AI Playground"
+    url: "/ai/"
     weight: 3
   - name: "About"
     url: "/about/"
@@ -16,6 +19,9 @@ footer:
   - name: "Home"
     url: "/"
     weight: 1
+  - name: "AI Playground"
+    url: "/ai/"
+    weight: 2
   - name: "Contact"
     url: "/contact/"
-    weight: 2
+    weight: 3

@@ -1,5 +1,5 @@
 ---
-title: ELCICA Syndicate — Extreme Legend Community of Indonesian Cyber Army
+title: ELCICA Intelligent Technology
 layout: landing
-description: ELCICA — Extreme Legend Community of Indonesian Cyber Army. Independent technology development, Rust engineering, and digital innovation.
+description: ELCICA builds intelligent software, AI integrations, and practical digital systems for businesses and people.
 ---
