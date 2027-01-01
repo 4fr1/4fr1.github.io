@@ -35,6 +35,7 @@
     if (typeof data === "string") return data;
     if (!data || typeof data !== "object") return "";
     if (typeof data.response === "string") return data.response;
+    if (typeof data.reply === "string") return data.reply;
     if (typeof data.text === "string") return data.text;
     if (typeof data.output === "string") return data.output;
     if (typeof data.content === "string") return data.content;
